@@ -1,3 +1,4 @@
+// Exercício 13: Cálculo do quadrado da soma de A, B e C
 let A = parseFloat(prompt("Informe o valor de A : "));
 let B = parseFloat(prompt("Informe o valor de B : "));
 let C = parseFloat(prompt("Informe o valor de C : "));
